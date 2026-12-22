@@ -1,5 +1,5 @@
 /* TOOT | توت — Service Worker: يخلّي الموقع يفتح أسرع ويشتغل حتى لو النت ضعيف */
-var CACHE = 'toot-v14';
+var CACHE = 'toot-v15';
 var CORE = ['./', 'index.html', 'code/style.css', 'code/app.js', 'code/menu-data.js',
   'images/toot-logo.webp', 'images/toot-badge.png', 'images/favicon.png',
   'images/poster-quality-brand.jpg', 'images/logo-mascot.webp', 'images/logo-word.webp'];
@@ -20,8 +20,9 @@ self.addEventListener('fetch', function (e) {
     e.respondWith(caches.match(req).then(function (hit) {
       return hit || fetch(req).then(function (res) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); return res; });
     }));
-  } else { // الصفحة والكود: من النت الأول علشان التحديثات توصل فورًا
-    e.respondWith(fetch(req).then(function (res) {
+  } else { // الصفحة والكود: من النت الأول، ومن غير كاش المتصفح، علشان التحديثات توصل فورًا
+    var fresh = req.mode === 'navigate' ? fetch(req) : fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' });
+    e.respondWith(fresh.then(function (res) {
       var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); return res;
     }).catch(function () { return caches.match(req).then(function (hit) { return hit || caches.match('index.html'); }); }));
   }
