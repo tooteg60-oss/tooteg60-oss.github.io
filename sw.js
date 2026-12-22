@@ -1,5 +1,5 @@
 /* TOOT | توت — Service Worker: يخلّي الموقع يفتح أسرع ويشتغل حتى لو النت ضعيف */
-var CACHE = 'toot-v13';
+var CACHE = 'toot-v14';
 var CORE = ['./', 'index.html', 'code/style.css', 'code/app.js', 'code/menu-data.js',
   'images/toot-logo.webp', 'images/toot-badge.png', 'images/favicon.png',
   'images/poster-quality-brand.jpg', 'images/logo-mascot.webp', 'images/logo-word.webp'];
