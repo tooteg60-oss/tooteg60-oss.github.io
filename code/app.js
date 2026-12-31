@@ -1136,9 +1136,10 @@
   // الفرد بياكل قد إيه من كل صنف: الفرخة الكاملة لـ٣–٤، النص لاتنين، وقطع الصدور على حسب عددها
   function portionOf(sizeName, productName) {
     var n = norm(sizeName || ''), pn = norm(productName || '');
-    var pcs = n.match(/([0-9٠-٩]+)\s*قطع/); if (pcs) return Math.max(1, toNum(pcs[1]) / 2);
+    var pcs = n.match(/([0-9٠-٩]+)\s*(قطع|سيخ|أسياخ|اسياخ)/); if (pcs) return Math.max(1, toNum(pcs[1]) / 2);
+    if (/بوكس/.test(pn)) return /الملكي|ميكس/.test(pn) ? 3 : 2;
     if (/كامل/.test(n)) return 4;
-    if (/نص|كبير/.test(n)) return 2;
+    if (/نص|كبير|لارج/.test(n)) return 2;
     if (/ربع|صغير|وسط/.test(n)) return 1;
     if (/نص|نصف/.test(pn)) return 2;
     if (/فرخ/.test(pn)) return 3.5;

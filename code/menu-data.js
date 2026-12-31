@@ -7,7 +7,7 @@
    وارفع الملف الناتج مكان الملف ده على GitHub (code/menu-data.js).
    ========================================================= */
 window.TOOT_DEFAULT = {
-  "version": 3,
+  "version": 4,
   "settings": {
     "name": "توت",
     "nameEn": "TOOT",
@@ -44,6 +44,10 @@ window.TOOT_DEFAULT = {
     {
       "id": "meals",
       "name": "وجبات"
+    },
+    {
+      "id": "boxes",
+      "name": "البوكسات"
     },
     {
       "id": "fatta",
@@ -115,7 +119,7 @@ window.TOOT_DEFAULT = {
       "id": "p3",
       "cat": "chicken",
       "name": "إضافة كومبو",
-      "desc": "أرز بسمتي + دقوس + طحينة مع طلب الفراخ.",
+      "desc": "أرز بسمتي + دقوس + طحينة.",
       "image": "images/food-tray.webp",
       "badge": "",
       "available": true,
@@ -141,6 +145,99 @@ window.TOOT_DEFAULT = {
           "price": 199
         }
       ]
+    },
+    {
+      "id": "p32",
+      "cat": "meals",
+      "name": "وجبة كفتة رانش",
+      "desc": "أرز + بطاطس + رانش + خبز.",
+      "image": "images/food-tray.webp",
+      "badge": "",
+      "available": true,
+      "price": 0,
+      "sizes": [
+        {
+          "name": "٢ قطعة",
+          "price": 99
+        },
+        {
+          "name": "٣ قطع",
+          "price": 125
+        }
+      ]
+    },
+    {
+      "id": "p33",
+      "cat": "meals",
+      "name": "وجبة شيش باربكيو",
+      "desc": "أرز + بطاطس + باربكيو + خبز.",
+      "image": "images/food-tray.webp",
+      "badge": "",
+      "available": true,
+      "price": 0,
+      "sizes": [
+        {
+          "name": "٢ سيخ",
+          "price": 115
+        },
+        {
+          "name": "٣ أسياخ",
+          "price": 145
+        }
+      ]
+    },
+    {
+      "id": "p34",
+      "cat": "meals",
+      "name": "وجبة فاهيتا باربكيو",
+      "desc": "أرز + بطاطس + باربكيو + خبز.",
+      "image": "images/food-tray.webp",
+      "badge": "",
+      "available": true,
+      "price": 0,
+      "sizes": [
+        {
+          "name": "ميديام",
+          "price": 150
+        },
+        {
+          "name": "لارج",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "id": "p35",
+      "cat": "boxes",
+      "name": "بوكس الملك",
+      "desc": "٣ سندوتشات كفتة رانش.",
+      "image": "images/food-wrap.webp",
+      "badge": "",
+      "available": true,
+      "price": 115,
+      "sizes": []
+    },
+    {
+      "id": "p36",
+      "cat": "boxes",
+      "name": "بوكس ميكس الملوك",
+      "desc": "٢ كفتة رانش + ١ شيش باربكيو.",
+      "image": "images/food-wrap.webp",
+      "badge": "",
+      "available": true,
+      "price": 150,
+      "sizes": []
+    },
+    {
+      "id": "p37",
+      "cat": "boxes",
+      "name": "بوكس توت الملكي",
+      "desc": "٢ شيش باربكيو + ١ فاهيتا باربكيو.",
+      "image": "images/food-wrap.webp",
+      "badge": "جديد",
+      "available": true,
+      "price": 200,
+      "sizes": []
     },
     {
       "id": "p5",
@@ -205,7 +302,40 @@ window.TOOT_DEFAULT = {
       "image": "images/food-wrap.webp",
       "badge": "",
       "available": true,
-      "price": 49,
+      "price": 40,
+      "sizes": []
+    },
+    {
+      "id": "p38",
+      "cat": "sandwich",
+      "name": "ساندوتش كفتة رانش",
+      "desc": "تقدم في عيش شامي مع صوص الرانش المميز.",
+      "image": "images/food-wrap.webp",
+      "badge": "",
+      "available": true,
+      "price": 45,
+      "sizes": []
+    },
+    {
+      "id": "p39",
+      "cat": "sandwich",
+      "name": "ساندوتش شيش باربكيو",
+      "desc": "قطع الشيش مغطاة بصوص الباربكيو المميز مع الخضار الطازج.",
+      "image": "images/food-wrap.webp",
+      "badge": "",
+      "available": true,
+      "price": 89,
+      "sizes": []
+    },
+    {
+      "id": "p40",
+      "cat": "sandwich",
+      "name": "ساندوتش فاهيتا باربكيو",
+      "desc": "قطع الفاهيتا مغطاة بصوص الباربكيو المميز مع قطع الخضار الطازج.",
+      "image": "images/food-wrap.webp",
+      "badge": "",
+      "available": true,
+      "price": 99,
       "sizes": []
     },
     {
